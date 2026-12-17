@@ -221,5 +221,42 @@ const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{
 document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 </script>
 </main>
+
+<style id="welcome-animation-final">
+.hero .hero-inner .kicker{
+  position:relative!important;
+  color:#fff!important;
+  border:1px solid #fff84a!important;
+  background:rgba(244,239,50,.12)!important;
+  box-shadow:0 0 0 1px rgba(255,248,74,.25),0 0 18px rgba(255,248,74,.65),0 0 42px rgba(255,248,74,.35),inset 0 0 20px rgba(255,248,74,.16)!important;
+  animation:welcomeBoxFinal .8s ease-in-out infinite!important;
+}
+.hero .hero-inner .kicker .welcome-glow{
+  display:inline-block!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  font-weight:900!important;
+  text-shadow:0 0 4px #fff,0 0 10px #fff84a,0 0 22px #fff000,0 0 38px #ffe600,0 0 60px #ffdf00!important;
+  animation:welcomeTextFinal .65s ease-in-out infinite!important;
+}
+.hero .hero-inner .kicker i{
+  background:#fff!important;
+  box-shadow:0 0 8px #fff,0 0 18px #fff000,0 0 30px #ffe600!important;
+  animation:welcomeDotFinal .65s ease-in-out infinite!important;
+}
+@keyframes welcomeTextFinal{
+  0%,100%{opacity:.72;filter:brightness(1);transform:scale(1);text-shadow:0 0 4px #fff,0 0 10px #fff84a,0 0 22px #fff000,0 0 38px #ffe600}
+  50%{opacity:1;filter:brightness(2.1);transform:scale(1.035);text-shadow:0 0 8px #fff,0 0 18px #fff,0 0 34px #fff000,0 0 58px #ffe600,0 0 80px #ffdf00}
+}
+@keyframes welcomeBoxFinal{
+  0%,100%{box-shadow:0 0 0 1px rgba(255,248,74,.2),0 0 12px rgba(255,248,74,.45),0 0 26px rgba(255,248,74,.22),inset 0 0 10px rgba(255,248,74,.08)}
+  50%{box-shadow:0 0 0 2px rgba(255,248,74,.55),0 0 26px rgba(255,248,74,.9),0 0 58px rgba(255,248,74,.6),inset 0 0 24px rgba(255,248,74,.22)}
+}
+@keyframes welcomeDotFinal{0%,100%{opacity:.65;transform:scale(.8)}50%{opacity:1;transform:scale(1.5)}}
+@media(prefers-reduced-motion:reduce){
+ .hero .hero-inner .kicker,.hero .hero-inner .kicker .welcome-glow,.hero .hero-inner .kicker i{animation:welcomeTextFinal .65s ease-in-out infinite!important}
+}
+</style>
+
 </body>
 </html>
