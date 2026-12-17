@@ -40,20 +40,20 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .section-wrap{width:min(1450px,calc(100% - 9.2vw));margin:0 auto}
 .ribbon-section{position:relative;overflow:hidden;padding:26px 0 30px;background:#050505;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12;isolation:isolate}
 .ribbon{position:relative;left:-2%;width:104%;overflow:hidden;white-space:nowrap;transform:rotate(-1.35deg);display:flex;align-items:center}
-.ribbon-yellow{height:50px;background:#f4ef32;color:#080808;z-index:2;box-shadow:0 8px 24px #0008}
-.ribbon-dark{height:46px;margin-top:5px;background:#0b0b0b;color:#f4f2eb;border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;transform:rotate(.7deg);z-index:1}
+.ribbon-yellow{height:42px;background:#f4ef32;color:#080808;z-index:2;box-shadow:0 8px 24px #0008}
+.ribbon-dark{height:38px;margin-top:4px;background:#0b0b0b;color:#f4f2eb;border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;transform:rotate(.7deg);z-index:1}
 .ribbon-track{display:flex;width:max-content;flex:0 0 auto;align-items:center;will-change:transform}
 .ribbon-track-left{animation:ribbon-left 34s linear infinite}
 .ribbon-track-right{animation:ribbon-right 38s linear infinite}
 .ribbon-group{display:flex;align-items:center;flex:0 0 auto}
-.ribbon-group span{display:inline-block;padding:0 14px;font:800 clamp(15px,2vw,28px)/1 var(--sans);letter-spacing:-.055em;text-transform:uppercase;white-space:nowrap}
-.ribbon-group b{display:inline-block;padding:0 6px;font-size:clamp(12px,1.5vw,19px);line-height:1;color:inherit}
+.ribbon-group span{display:inline-block;padding:0 11px;font:800 clamp(13px,1.7vw,24px)/1 var(--sans);letter-spacing:-.055em;text-transform:uppercase;white-space:nowrap}
+.ribbon-group b{display:inline-block;padding:0 5px;font-size:clamp(10px,1.3vw,16px);line-height:1;color:inherit}
 .ribbon-dark .ribbon-group span:nth-of-type(odd){color:transparent;-webkit-text-stroke:1px #777}
 .ribbon-dark .ribbon-group span:nth-of-type(even){color:#f4f2eb}
 .ribbon:hover .ribbon-track{animation-play-state:paused}
 @keyframes ribbon-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes ribbon-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-@media(max-width:760px){.ribbon-section{padding:14px 0 16px}.ribbon-yellow{height:40px}.ribbon-dark{height:38px;margin-top:4px}.ribbon-group span{font-size:clamp(13px,3.5vw,18px);padding:0 9px}.ribbon-group b{font-size:11px;padding:0 3px}}
+@media(max-width:760px){.ribbon-section{padding:11px 0 13px}.ribbon-yellow{height:34px}.ribbon-dark{height:32px;margin-top:3px}.ribbon-group span{font-size:clamp(11px,3vw,15px);padding:0 7px}.ribbon-group b{font-size:9px;padding:0 3px}}
 @media(prefers-reduced-motion:reduce){.ribbon-track{animation:none}}
 .story-section{padding:clamp(85px,12vw,165px) 0}
 .eyebrow{font:10px var(--mono);letter-spacing:.17em;color:var(--yellow);text-transform:uppercase;margin-bottom:24px}
