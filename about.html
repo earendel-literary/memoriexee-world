@@ -51,6 +51,27 @@ h2 em{font-style:normal;color:var(--yellow)}
 @media(max-width:900px){header{width:calc(100% - 28px);top:10px;height:60px;padding:0 12px}.brand{font-size:12px;gap:8px}.brand-mark{width:30px;height:30px}nav{gap:12px}nav a{font-size:10px}.header-cta{padding:10px 12px;font-size:10px}.footer-info{grid-template-columns:repeat(2,1fr);row-gap:32px}.footer-contact{grid-template-columns:150px 1fr 65px;gap:18px}.footer-contact-button{width:60px;height:60px}}
 @media(max-width:760px){.wrap{width:calc(100% - 38px)}.intro-grid{grid-template-columns:1fr;gap:30px}.pillars,.timeline{grid-template-columns:1fr}.pillar{min-height:190px}.about-hero{min-height:76vh}.about-hero:before{inset:0 -18% 0 5%;background-position:right center;opacity:.35}.hero-index{gap:18px;flex-wrap:wrap}.statement{width:calc(100% - 24px)}.statement p{margin-left:0}.footer-contact{grid-template-columns:1fr 56px;gap:12px;padding:30px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(36px,10vw,55px)}.footer-contact-button{width:52px;height:52px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:28px 18px;padding:30px 22px}.footer-brandline{font-size:24px}.footer-col{font-size:11px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}nav a:nth-child(3),nav a:nth-child(4){display:none}}
 @media(max-width:480px){header{border-radius:14px}.brand{font-size:10px}.brand-mark{width:27px;height:27px}nav{gap:10px}nav a{font-size:9px}.header-cta{font-size:9px;padding:9px 10px}.about-hero{padding-top:145px;padding-bottom:65px}h1{font-size:clamp(58px,14vw,76px)}.lead{font-size:13px}.footer-contact{min-height:180px}}
+
+/* Founder profile layout */
+.founder-section{padding:125px 0 115px;border-bottom:1px solid var(--line)}
+.founder-grid{display:grid;grid-template-columns:minmax(300px,.78fr) minmax(0,1.22fr);gap:clamp(45px,6vw,90px);align-items:center}
+.founder-photo{position:relative;min-height:570px;border:1px solid #ffffff22;border-radius:30px;overflow:hidden;background:#101010;isolation:isolate}
+.founder-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.94),transparent 42%),url('assets/nayeem-evan.webp') center 22%/cover no-repeat;filter:grayscale(1);z-index:-1;transition:transform .8s ease}
+.founder-photo:hover:before{transform:scale(1.035)}
+.founder-photo-caption{position:absolute;left:26px;right:26px;bottom:25px}
+.founder-photo-caption h3{font-size:23px;letter-spacing:-.05em;margin:0 0 7px}
+.founder-photo-caption p{font-size:12px;color:#aaa;margin:0}
+.founder-seal{position:absolute;right:-22px;top:-22px;width:128px;height:128px;border-radius:50%;border:1px solid #ffffff38;background:#090909;display:grid;place-items:center;text-align:center;color:#aaa;font:8px var(--mono);letter-spacing:.18em;transform:rotate(12deg);padding:18px}
+.founder-seal b{font-size:25px;color:var(--yellow);font-weight:400;letter-spacing:0}
+.founder-copy .eyebrow{display:inline-flex;border:1px solid #ffffff30;border-radius:30px;padding:9px 15px;margin:0 0 27px;color:#aaa;letter-spacing:.15em}
+.founder-copy h2{font-size:clamp(44px,5.1vw,70px);letter-spacing:-.075em;line-height:1.04;margin:0 0 45px}
+.founder-quote{font-size:clamp(26px,3.05vw,43px);line-height:1.2;font-weight:800;letter-spacing:-.055em;margin:0 0 38px;max-width:850px}
+.founder-quote:before{content:"“";display:block;color:var(--yellow);font-size:62px;line-height:.7;margin-bottom:12px}
+.founder-bio{border-top:1px solid #ffffff28;padding-top:28px;color:#aaa;font-size:14px;line-height:2;max-width:850px}
+.founder-bio p{margin:0 0 18px}
+.founder-action{display:inline-flex;align-items:center;gap:22px;margin-top:15px;background:var(--yellow);color:#111;padding:15px 22px;border-radius:12px;font-size:12px;font-weight:800}
+@media(max-width:760px){.founder-section{padding:105px 0 75px}.founder-grid{grid-template-columns:1fr;gap:45px}.founder-photo{min-height:490px;max-width:520px;width:100%}.founder-seal{right:-8px;top:-8px;width:105px;height:105px}.founder-copy h2{margin-bottom:32px}.founder-quote{font-size:29px}.founder-bio{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -61,12 +82,22 @@ h2 em{font-style:normal;color:var(--yellow)}
 </header>
 <main>
 <section class="about-hero"><div class="wrap hero-content"><div class="eyebrow">MEMORIEXEE / THE PERSON BEHIND THE WORLD</div><h1>BEYOND THE<br><span>PROFILE.</span></h1><p class="lead">A little more than a name, a photograph, or a digital space. This is the story of the mind, curiosity and ambitions behind MEMORIEXEE.</p><div class="hero-index"><span>01 — THE PERSON</span><span>NAYEEM EVAN</span><span>CREATOR · DREAMER · BUILDER</span></div></div></section>
-<section class="section"><div class="wrap"><div class="intro-grid"><div><div class="eyebrow">01 / A PERSONAL INTRODUCTION</div><div style="font:10px var(--mono);color:#777;letter-spacing:.14em">NOT A FINISHED STORY</div></div><div class="copy"><h2>I'm Nayeem Evan.<br><em>Still becoming.</em></h2><p style="margin-top:30px">I'm a curious mind drawn to creativity, technology, business and the endless process of learning. I enjoy exploring ideas, understanding how things work and turning imagination into something real.</p><p>MEMORIEXEE is a reflection of that journey — not a finished destination, but a personal digital world that grows as I do. It brings together the things I think about, the things I want to build and the moments that shape my perspective.</p><p>Some chapters are planned. Some are still unwritten. I believe there is meaning in both.</p></div></div>
-<div class="pillars">
-<article class="pillar"><small>01 / CURIOSITY</small><div><h3>Always learning.</h3><p>Asking questions, exploring unfamiliar paths and staying open to new ways of thinking.</p></div></article>
-<article class="pillar"><small>02 / CREATION</small><div><h3>Make it matter.</h3><p>Building digital spaces and ideas with intention, personality and a point of view.</p></div></article>
-<article class="pillar"><small>03 / AMBITION</small><div><h3>Keep becoming.</h3><p>Taking small steps toward bigger goals, without losing sight of the process.</p></div></article>
-</div></div></section>
+<section class="founder-section"><div class="wrap founder-grid">
+<div class="founder-photo" role="img" aria-label="Portrait of Nayeem Evan">
+<div class="founder-seal"><span>CREATOR · BUILDER · DREAMER<br><b>✳</b><br>MEMORIEXEE</span></div>
+<div class="founder-photo-caption"><h3>Nayeem Evan</h3><p>Founder &amp; Creator · MEMORIEXEE</p></div>
+</div>
+<div class="founder-copy">
+<div class="eyebrow">THE FOUNDER</div>
+<h2>About Nayeem Evan</h2>
+<p class="founder-quote">I believe in building my own world, learning through every chapter, and turning quiet ambitions into something real.</p>
+<div class="founder-bio">
+<p>I'm Nayeem Evan, the creator behind MEMORIEXEE. I'm drawn to creativity, technology, business and the endless process of learning. I enjoy exploring ideas, understanding how things work and turning imagination into something real.</p>
+<p>MEMORIEXEE is more than a website. It's a reflection of my thoughts, memories, ambitions and the things I want to build. Every part of this world carries a little piece of my journey — still growing, still evolving, and always becoming.</p>
+</div>
+<a class="founder-action" href="index.html#worlds">Explore my world <span>↗</span></a>
+</div>
+</div></section>
 <section class="section" style="border:0;padding-top:0"><div class="wrap statement"><div class="eyebrow">A PERSONAL REMINDER</div><h2>Build quietly.<br>Think deeply.<br>Let the work speak.</h2><p>Not everything needs to be understood by everyone. Some things are worth building simply because they mean something to you.</p></div></section>
 <section class="section"><div class="wrap"><div class="eyebrow">02 / WHAT SHAPES MY WORLD</div><h2>Three things I<br><em>keep close.</em></h2><div class="timeline">
 <article class="time-item"><span>01 — THOUGHTS</span><h3>Ideas & perspectives</h3><p>The questions, observations and reflections that keep my mind active and my point of view evolving.</p></article>
