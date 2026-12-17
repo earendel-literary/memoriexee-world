@@ -106,27 +106,28 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .mind-grid .mind-row:hover{border-color:#fff86a!important;box-shadow:0 0 0 1px rgba(244,239,50,.34),0 0 24px rgba(244,239,50,.48),0 0 58px rgba(244,239,50,.3),inset 0 0 28px rgba(244,239,50,.1)!important;}
 @media(max-width:760px){.mind-grid .mind-row{border:1px solid #f4ef32!important;box-shadow:0 0 0 1px rgba(244,239,50,.2),0 0 16px rgba(244,239,50,.32),0 0 34px rgba(244,239,50,.2)!important;}}
 
-/* NEW FOOTER — clean rebuild */
-.site-footer{display:block!important;width:100%!important;max-width:none!important;margin:72px 0 30px!important;padding:0 clamp(14px,4.6vw,70px)!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;font-family:var(--sans);letter-spacing:normal}
-.footer-shell{position:relative;isolation:isolate;display:block;width:100%;max-width:1450px;margin:0 auto;padding:clamp(28px,5vw,64px);border:1px solid rgba(244,239,50,.72);border-radius:24px;background:radial-gradient(ellipse at 8% 0%,rgba(244,239,50,.09),transparent 38%),linear-gradient(145deg,#15150f 0%,#0b0b0a 48%,#10100b 100%);box-shadow:0 0 0 1px rgba(244,239,50,.12),0 18px 70px rgba(0,0,0,.45),0 0 34px rgba(244,239,50,.13)}
-.footer-topline{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.13);color:#aaa;font:9px var(--mono);letter-spacing:.16em}
-.footer-topline span:first-child{color:var(--yellow)}
-.footer-main{display:grid;grid-template-columns:1.15fr 1.85fr;gap:7vw;padding:44px 0 50px}
-.footer-logo{display:inline-block;font-size:clamp(27px,3vw,40px);font-weight:800;letter-spacing:-.075em;color:#f2f1ee}
-.footer-logo span,.footer-logo sup{color:var(--yellow)}.footer-logo sup{font:10px var(--mono);vertical-align:top;margin-left:4px}
-.footer-brand p{max-width:330px;color:#999;font-size:13px;line-height:1.9;margin:18px 0 25px}
-.footer-status{display:inline-flex;align-items:center;gap:9px;color:#bbb;font:9px var(--mono);letter-spacing:.13em}
-.footer-status i{width:7px;height:7px;border-radius:50%;background:var(--yellow);box-shadow:0 0 13px var(--yellow)}
-.footer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
-.footer-label{font:9px var(--mono);letter-spacing:.16em;color:var(--yellow);margin-bottom:8px}
-.footer-col a{font-size:12px;color:#aaa;transition:color .2s,transform .2s}
-.footer-col a:hover{color:#fff;transform:translateX(4px)}
-.footer-wordmark{overflow:hidden;margin:0 0 28px;font-size:clamp(48px,13.5vw,190px);font-weight:800;letter-spacing:-.105em;line-height:.78;white-space:nowrap;color:rgba(255,255,255,.055);user-select:none}
-.footer-wordmark span{color:rgba(244,239,50,.28)}
-.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);color:#777;font:9px var(--mono);letter-spacing:.09em}
-.footer-bottom a{color:#ddd;transition:color .2s}.footer-bottom a:hover{color:var(--yellow)}
-@media(max-width:760px){.site-footer{margin:48px 0 18px!important;padding:0 14px!important}.footer-shell{padding:30px 20px 22px;border-radius:18px}.footer-topline{font-size:8px;padding-bottom:22px}.footer-main{grid-template-columns:1fr;gap:35px;padding:32px 0 38px}.footer-links{gap:12px}.footer-label{font-size:8px}.footer-col a{font-size:11px}.footer-wordmark{font-size:13.5vw;margin-bottom:22px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px;font-size:8px}}
+/* FOOTER — split contact banner + compact information panel */
+.site-footer{display:block!important;width:100%!important;max-width:none!important;margin:70px 0 28px!important;padding:0 clamp(14px,4.6vw,70px)!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:hidden!important;font-family:var(--sans);letter-spacing:normal}
+.footer-shell{width:100%;max-width:1450px;margin:0 auto;background:#0b0b0b;border:1px solid rgba(255,255,255,.12)}
+.footer-contact{min-height:245px;display:grid;grid-template-columns:220px 1fr 100px;align-items:center;gap:35px;padding:48px clamp(25px,3.5vw,52px);background:#f4ef32;color:#101010}
+.footer-contact-kicker{font-size:12px;line-height:1.45;font-weight:600;letter-spacing:-.02em;text-transform:uppercase}
+.footer-contact-title{display:inline-block;width:max-content;max-width:100%;font-size:clamp(48px,6vw,78px);line-height:.98;letter-spacing:-.075em;font-weight:700;border-bottom:2px solid rgba(16,16,16,.55);padding-bottom:8px}
+.footer-contact-button{width:78px;height:78px;border:0;border-radius:50%;display:grid;place-items:center;background:#101010;color:#f4ef32;font-size:32px;transition:transform .25s,background .25s}
+.footer-contact-button:hover{transform:translateX(5px);background:#292817}
+.footer-info{display:grid;grid-template-columns:1.05fr 1.15fr 1.15fr 1.2fr;gap:clamp(20px,3vw,45px);padding:48px clamp(25px,3.5vw,52px) 44px;background:#0b0b0b;color:#eee}
+.footer-brandline{max-width:220px;font-size:clamp(25px,2.6vw,35px);line-height:1.02;letter-spacing:-.065em;font-weight:700}
+.footer-brandline span{color:#f4ef32}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-size:12px;line-height:1.5;color:#d0d0cc}
+.footer-col .footer-label{font-size:11px;font-weight:700;color:#f4ef32;margin:0 0 12px;letter-spacing:0}
+.footer-col a{color:#d0d0cc;text-decoration:underline;text-underline-offset:3px;transition:color .2s}
+.footer-col a:hover{color:#f4ef32}
+.footer-socials{display:flex;align-items:center;gap:25px;margin-top:8px}
+.footer-socials a{font-size:18px;font-weight:700;text-decoration:none;color:#eee}
+.footer-socials a:hover{color:#f4ef32}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding:16px clamp(25px,3.5vw,52px);border-top:1px solid #ffffff1c;background:#0b0b0b;color:#777;font:9px var(--mono);letter-spacing:.08em}
+.footer-bottom a{color:#f4ef32}
+@media(max-width:900px){.footer-contact{grid-template-columns:150px 1fr 70px;gap:22px;min-height:210px}.footer-contact-button{width:64px;height:64px}.footer-info{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
+@media(max-width:560px){.site-footer{margin:48px 0 18px!important;padding:0 14px!important}.footer-contact{min-height:190px;grid-template-columns:1fr 58px;gap:12px;padding:32px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(42px,11vw,58px)}.footer-contact-button{width:54px;height:54px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:30px 18px;padding:32px 22px}.footer-brandline{font-size:25px}.footer-col{font-size:11px}.footer-col .footer-label{font-size:10px}.footer-socials{gap:17px}.footer-socials a{font-size:16px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}}
 </style>
 </head>
 <body>
@@ -174,20 +175,17 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <section class="final-cta section-wrap reveal"><div class="eyebrow">THE NEXT CHAPTER STARTS HERE</div><h2>Welcome to my<br><span>OPEKKHA WORLD.</span></h2><p>There's more to discover, more to create, and a lot still waiting to take shape.</p><a class="btn btn-primary" href="portfolio/">Step inside <span>↗</span></a></section>
 <footer class="site-footer">
 <div class="footer-shell">
-  <div class="footer-topline"><span>MEMORIEXEE® / THE PERSONAL WORLD</span><span>EST. 2026 · NAYEEM EVAN</span></div>
-  <div class="footer-main">
-    <div class="footer-brand">
-      <a class="footer-logo" href="./">MEMORIE<span>XEE</span><sup>®</sup></a>
-      <p>A personal world of thoughts, memories, ambitions and everything still becoming.</p>
-      <span class="footer-status"><i></i> A WORLD OF MY OWN</span>
-    </div>
-    <div class="footer-links">
-      <div class="footer-col"><span class="footer-label">EXPLORE</span><a href="./">Home</a><a href="#worlds">My World</a><a href="#about">About Me</a></div>
-      <div class="footer-col"><span class="footer-label">MY SPACES</span><a href="portfolio/">Portfolio</a><a href="business/">Business</a><a href="finance/">Finance</a></div>
-      <div class="footer-col"><span class="footer-label">CONNECT</span><a href="https://www.instagram.com/evanexego/" target="_blank" rel="noopener">Instagram ↗</a><a href="#top">Back to top ↑</a></div>
-    </div>
+  <div class="footer-contact">
+    <div class="footer-contact-kicker">A WORLD OF<br>MY OWN. ↗</div>
+    <a class="footer-contact-title" href="https://www.instagram.com/evanexego/">Let's connect</a>
+    <a class="footer-contact-button" href="https://www.instagram.com/evanexego/" aria-label="Contact on Instagram">→</a>
   </div>
-  <div class="footer-wordmark" aria-hidden="true">MEMORIEXEE<span>.</span></div>
+  <div class="footer-info">
+    <div class="footer-brandline">A personal world for <span>curious minds.</span></div>
+    <div class="footer-col"><span class="footer-label">EXPLORE</span><a href="./">Home</a><a href="#worlds">My World</a><a href="#about">About Me</a></div>
+    <div class="footer-col"><span class="footer-label">MY SPACES</span><a href="portfolio/">Portfolio</a><a href="business/">Business</a><a href="finance/">Finance</a></div>
+    <div class="footer-col"><span class="footer-label">FOLLOW THE JOURNEY</span><span>Find me across the internet.</span><div class="footer-socials"><a href="https://www.instagram.com/evanexego/" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="#top" aria-label="Back to top">↑</a></div></div>
+  </div>
   <div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
 </div>
 </footer>
