@@ -223,42 +223,37 @@ document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 </main>
 
 <style id="welcome-animation-final">
-/* Subtle welcome glow — softened on request */
+/* Clean white welcome text; only the side indicator animates */
 .hero .hero-inner .kicker{
-  position:relative!important;
   color:#fff!important;
-  border:1px solid rgba(244,239,50,.48)!important;
-  background:rgba(244,239,50,.045)!important;
-  box-shadow:0 0 8px rgba(244,239,50,.12),inset 0 0 7px rgba(244,239,50,.035)!important;
-  animation:welcomeBoxSoft 3.8s ease-in-out infinite!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  background:rgba(255,255,255,.025)!important;
+  box-shadow:none!important;
+  animation:none!important;
 }
 .hero .hero-inner .kicker .welcome-glow{
-  display:inline-block!important;
   color:#fff!important;
   -webkit-text-fill-color:#fff!important;
   font-weight:800!important;
-  text-shadow:0 0 3px rgba(255,255,255,.35),0 0 7px rgba(244,239,50,.22)!important;
-  animation:welcomeTextSoft 3.8s ease-in-out infinite!important;
+  text-shadow:none!important;
+  filter:none!important;
+  opacity:1!important;
+  animation:none!important;
+  transform:none!important;
 }
 .hero .hero-inner .kicker i{
-  background:#f4ef32!important;
-  box-shadow:0 0 5px rgba(244,239,50,.3)!important;
-  animation:welcomeDotSoft 3.8s ease-in-out infinite!important;
+  background:#ff3434!important;
+  box-shadow:0 0 5px rgba(255,52,52,.28)!important;
+  animation:welcomeRedBlink 2.2s ease-in-out infinite!important;
+  transform-origin:center;
 }
-@keyframes welcomeTextSoft{
-  0%,100%{opacity:.94;text-shadow:0 0 3px rgba(255,255,255,.28),0 0 6px rgba(244,239,50,.16)}
-  50%{opacity:1;text-shadow:0 0 4px rgba(255,255,255,.45),0 0 10px rgba(244,239,50,.3)}
-}
-@keyframes welcomeBoxSoft{
-  0%,100%{box-shadow:0 0 5px rgba(244,239,50,.08),inset 0 0 5px rgba(244,239,50,.025)}
-  50%{box-shadow:0 0 10px rgba(244,239,50,.18),inset 0 0 8px rgba(244,239,50,.05)}
-}
-@keyframes welcomeDotSoft{
-  0%,100%{opacity:.78}
-  50%{opacity:1}
+@keyframes welcomeRedBlink{
+  0%,100%{opacity:1;transform:scale(1);box-shadow:0 0 5px rgba(255,52,52,.28)}
+  48%,58%{opacity:.18;transform:scale(.88);box-shadow:none}
+  78%{opacity:1;transform:scale(1.08);box-shadow:0 0 7px rgba(255,52,52,.38)}
 }
 @media(prefers-reduced-motion:reduce){
- .hero .hero-inner .kicker,.hero .hero-inner .kicker .welcome-glow,.hero .hero-inner .kicker i{animation:none!important}
+ .hero .hero-inner .kicker i{animation:none!important}
 }
 </style>
 
