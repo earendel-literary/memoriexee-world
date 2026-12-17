@@ -129,6 +129,15 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .site-footer{position:relative!important;width:calc(100% - 9.2vw)!important;max-width:1450px!important;margin:70px auto 28px!important;padding:78px clamp(22px,4vw,60px) 26px!important;border:1px solid rgba(244,239,50,.48)!important;border-radius:22px!important;box-shadow:0 0 0 1px rgba(244,239,50,.08),0 0 28px rgba(244,239,50,.12),0 0 65px rgba(244,239,50,.07)!important;background:linear-gradient(145deg,#11110d 0%,#090909 55%,#101009 100%)!important}
 .site-footer:before{content:"FOOTER";position:absolute;top:0;left:clamp(22px,4vw,60px);transform:translateY(-50%);padding:8px 17px;border:1px solid rgba(244,239,50,.75);border-radius:7px;background:#0b0b09;color:#f4ef32;font:9px var(--mono);letter-spacing:.2em;box-shadow:0 0 18px rgba(244,239,50,.18)}
 @media(max-width:760px){.site-footer{width:calc(100% - 28px)!important;margin:55px auto 18px!important;padding:62px 20px 22px!important;border-radius:17px!important}.site-footer:before{left:20px}}
+
+/* Footer: one clearly defined outer box containing every footer element */
+.site-footer{display:block!important;width:100%!important;max-width:none!important;margin:64px 0 0!important;padding:0 4.6vw 28px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.site-footer:before{content:none!important}
+.footer-shell{position:relative;width:100%;max-width:1450px;margin:0 auto;padding:clamp(28px,5vw,68px) clamp(20px,4vw,58px) 25px;border:1px solid #f4ef32!important;border-radius:22px;background:linear-gradient(145deg,#15150f 0%,#090909 55%,#111108 100%);box-shadow:0 0 0 1px rgba(244,239,50,.14),0 0 25px rgba(244,239,50,.25),0 0 65px rgba(244,239,50,.14),inset 0 0 35px rgba(244,239,50,.035)}
+.footer-main{padding-bottom:48px}
+.footer-wordmark{margin-top:12px}
+.footer-bottom{padding-top:22px}
+@media(max-width:760px){.site-footer{padding:0 14px 18px!important;margin-top:48px!important}.footer-shell{padding:45px 18px 22px;border-radius:17px}.footer-main{padding-bottom:38px}}
 </style>
 </head>
 <body>
@@ -174,7 +183,7 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <div class="note-grid"><article class="note"><small>NOTE — 001</small><h3>Stay curious.</h3><p>Keep asking questions. Keep learning. Never let familiarity become a limit.</p></article><article class="note"><small>NOTE — 002</small><h3>Make it personal.</h3><p>Create with intention. Let the work carry a point of view, not just a style.</p></article><article class="note"><small>NOTE — 003</small><h3>Play the long game.</h3><p>Progress takes patience. Build something meaningful, one step at a time.</p></article></div>
 </section>
 <section class="final-cta section-wrap reveal"><div class="eyebrow">THE NEXT CHAPTER STARTS HERE</div><h2>Welcome to my<br><span>OPEKKHA WORLD.</span></h2><p>There's more to discover, more to create, and a lot still waiting to take shape.</p><a class="btn btn-primary" href="portfolio/">Step inside <span>↗</span></a></section>
-<footer class="site-footer section-wrap">
+<footer class="site-footer section-wrap"><div class="footer-shell">
 <div class="footer-main">
   <div class="footer-brand">
     <a class="footer-logo" href="./">MEMORIE<span>XEE</span><sup>®</sup></a>
@@ -189,7 +198,7 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 </div>
 <div class="footer-wordmark" aria-hidden="true">MEMORIEXEE<span>.</span></div>
 <div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
-</footer>
+</div></footer>
 <script>
 const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
