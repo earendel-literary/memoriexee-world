@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="About Nayeem Evan — the mind behind MEMORIEXEE.">
+<title>About — MEMORIEXEE®</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--white:#f2f1ee;--muted:#aaa9a4;--yellow:#f4ef32;--line:rgba(255,255,255,.13);--mono:'DM Mono',monospace;--sans:'Manrope',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}
+body:after{content:"";position:fixed;inset:0;z-index:8;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+header{height:64px;position:absolute;z-index:10;top:16px;left:50%;transform:translateX(-50%);width:min(1450px,calc(100% - 9.2vw));padding:0 18px;display:flex;align-items:center;justify-content:space-between;border:1px solid #ffffff20;border-radius:18px;background:rgba(14,14,14,.76);backdrop-filter:blur(18px);box-shadow:0 12px 50px #0008}
+.brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:800;letter-spacing:.04em;white-space:nowrap}.brand-mark{width:34px;height:34px;border:1px solid #ffffff28;border-radius:10px;display:grid;place-items:center;color:var(--yellow);font:15px var(--mono)}.brand span:last-child{color:var(--yellow)}
+nav{display:flex;align-items:center;gap:clamp(15px,2.6vw,42px)}nav a{font-size:12px;font-weight:600;color:#bdbdb9;transition:.25s}nav a:hover,nav a.active{color:#fff}nav a.active:before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#f04b62;box-shadow:0 0 12px #f04b62}
+.header-cta{background:var(--yellow);color:#101010;padding:12px 18px;border-radius:13px;font-size:12px;font-weight:800}
+.wrap{width:min(1450px,calc(100% - 9.2vw));margin:0 auto}
+.about-hero{min-height:78vh;position:relative;display:flex;align-items:flex-end;padding:170px 0 85px;overflow:hidden;border-bottom:1px solid var(--line)}
+.about-hero:before{content:"";position:absolute;inset:0 0 0 28%;background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.82) 25%,rgba(8,8,8,.12) 70%,#080808 100%),linear-gradient(0deg,#080808 0%,transparent 48%,#080808 100%),url('assets/nayeem-evan.webp') right 20% center/contain no-repeat;filter:grayscale(1);opacity:.48;mask-image:linear-gradient(90deg,transparent,#000 20%,#000 85%,transparent)}
+.hero-content{position:relative;z-index:1;max-width:900px}.eyebrow{font:10px var(--mono);letter-spacing:.17em;color:var(--yellow);text-transform:uppercase;margin-bottom:25px}
+h1{font-size:clamp(66px,10vw,145px);line-height:.86;letter-spacing:-.09em;margin:0 0 30px;font-weight:800}h1 span{color:var(--yellow)}
+.lead{max-width:620px;color:#c4c3be;font-size:clamp(15px,1.3vw,18px);line-height:1.9;margin:0}
+.hero-index{display:flex;gap:35px;margin-top:48px;padding-top:20px;border-top:1px solid #ffffff25;color:#999;font:10px var(--mono);letter-spacing:.1em}
+.section{padding:clamp(75px,10vw,140px) 0;border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:.7fr 1.5fr;gap:8vw;align-items:start}
+h2{font-size:clamp(38px,6vw,78px);line-height:.96;letter-spacing:-.075em;margin:0;font-weight:750}
+h2 em{font-style:normal;color:var(--yellow)}
+.copy p{max-width:740px;color:#aaa;font-size:15px;line-height:2;margin:0 0 22px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:70px}
+.pillar{min-height:245px;padding:27px;border:1px solid #ffffff20;background:linear-gradient(145deg,#17170f,#0b0b0b);display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.pillar:hover{border-color:#f4ef3280;transform:translateY(-4px)}
+.pillar small{font:10px var(--mono);letter-spacing:.14em;color:var(--yellow)}
+.pillar h3{font-size:30px;letter-spacing:-.06em;margin:0 0 10px}
+.pillar p{font-size:12px;line-height:1.8;color:#999;margin:0}
+.statement{background:var(--yellow);color:#101010;padding:clamp(42px,7vw,95px);margin:0 auto}
+.statement .eyebrow{color:#38360b}.statement h2{font-size:clamp(42px,7.4vw,100px);max-width:1050px}.statement p{max-width:480px;margin:25px 0 0 auto;line-height:1.9;font-size:14px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:60px}
+.time-item{border-top:1px solid #ffffff38;padding-top:20px}.time-item span{font:10px var(--mono);color:var(--yellow)}.time-item h3{font-size:23px;letter-spacing:-.05em;margin:20px 0 10px}.time-item p{font-size:12px;color:#999;line-height:1.8;margin:0}
+.signature{padding:100px 0;text-align:center}.signature p{font:11px var(--mono);letter-spacing:.16em;color:#999}.signature h2{font-size:clamp(45px,8vw,100px);margin:18px auto}.signature h2 span{color:var(--yellow)}
+.site-footer{display:block;width:100%;margin:0 0 28px;padding:0 clamp(14px,4.6vw,70px);font-family:var(--sans)}
+.footer-shell{width:100%;max-width:1450px;margin:0 auto;background:#0b0b0b;border:1.5px solid var(--yellow);border-radius:22px;overflow:hidden;box-shadow:0 18px 55px #0008}
+.footer-contact{min-height:220px;display:grid;grid-template-columns:200px minmax(0,1fr) 82px;align-items:center;gap:30px;padding:42px 48px;background:var(--yellow);color:#101010}
+.footer-contact-kicker{font-size:12px;line-height:1.5;font-weight:700;text-transform:uppercase}
+.footer-contact-title{font-size:clamp(42px,6vw,76px);line-height:1;font-weight:800;letter-spacing:-.07em;border-bottom:2px solid #101010;padding-bottom:9px;color:#101010;width:max-content;max-width:100%}
+.footer-contact-button{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#101010;color:var(--yellow);font-size:32px}
+.footer-info{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.2fr;gap:30px;padding:42px 48px;color:#eee}
+.footer-brandline{max-width:220px;font-size:30px;line-height:1.08;font-weight:800;letter-spacing:-.06em}.footer-brandline span,.footer-label{color:var(--yellow)}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:11px;font-size:12px;line-height:1.5;color:#d0d0cc}.footer-label{font-size:11px;font-weight:800;margin-bottom:9px}.footer-col a{color:#d0d0cc}.footer-col a:hover{color:var(--yellow)}.footer-socials{display:flex;gap:22px;margin-top:8px}.footer-socials a{color:var(--yellow);font-size:18px;font-weight:800}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding:16px 48px;border-top:1px solid #ffffff25;color:#888;font:9px var(--mono);letter-spacing:.08em}.footer-bottom a{color:var(--yellow)}
+@media(max-width:900px){header{width:calc(100% - 28px);top:10px;height:60px;padding:0 12px}.brand{font-size:12px;gap:8px}.brand-mark{width:30px;height:30px}nav{gap:12px}nav a{font-size:10px}.header-cta{padding:10px 12px;font-size:10px}.footer-info{grid-template-columns:repeat(2,1fr);row-gap:32px}.footer-contact{grid-template-columns:150px 1fr 65px;gap:18px}.footer-contact-button{width:60px;height:60px}}
+@media(max-width:760px){.wrap{width:calc(100% - 38px)}.intro-grid{grid-template-columns:1fr;gap:30px}.pillars,.timeline{grid-template-columns:1fr}.pillar{min-height:190px}.about-hero{min-height:76vh}.about-hero:before{inset:0 -18% 0 5%;background-position:right center;opacity:.35}.hero-index{gap:18px;flex-wrap:wrap}.statement{width:calc(100% - 24px)}.statement p{margin-left:0}.footer-contact{grid-template-columns:1fr 56px;gap:12px;padding:30px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(36px,10vw,55px)}.footer-contact-button{width:52px;height:52px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:28px 18px;padding:30px 22px}.footer-brandline{font-size:24px}.footer-col{font-size:11px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}nav a:nth-child(3),nav a:nth-child(4){display:none}}
+@media(max-width:480px){header{border-radius:14px}.brand{font-size:10px}.brand-mark{width:27px;height:27px}nav{gap:10px}nav a{font-size:9px}.header-cta{font-size:9px;padding:9px 10px}.about-hero{padding-top:145px;padding-bottom:65px}h1{font-size:clamp(58px,14vw,76px)}.lead{font-size:13px}.footer-contact{min-height:180px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="./"><span class="brand-mark">M</span><span>MEMORIE<span>XEE</span>®</span></a>
+<nav aria-label="Main menu"><a href="./">Home</a><a href="portfolio/">Portfolio</a><a href="business/">Business</a><a href="finance/">Finance</a><a class="active" href="about.html">About</a></nav>
+<a class="header-cta" href="index.html#worlds">Explore my world ↗</a>
+</header>
+<main>
+<section class="about-hero"><div class="wrap hero-content"><div class="eyebrow">MEMORIEXEE / THE PERSON BEHIND THE WORLD</div><h1>BEYOND THE<br><span>PROFILE.</span></h1><p class="lead">A little more than a name, a photograph, or a digital space. This is the story of the mind, curiosity and ambitions behind MEMORIEXEE.</p><div class="hero-index"><span>01 — THE PERSON</span><span>NAYEEM EVAN</span><span>CREATOR · DREAMER · BUILDER</span></div></div></section>
+<section class="section"><div class="wrap"><div class="intro-grid"><div><div class="eyebrow">01 / A PERSONAL INTRODUCTION</div><div style="font:10px var(--mono);color:#777;letter-spacing:.14em">NOT A FINISHED STORY</div></div><div class="copy"><h2>I'm Nayeem Evan.<br><em>Still becoming.</em></h2><p style="margin-top:30px">I'm a curious mind drawn to creativity, technology, business and the endless process of learning. I enjoy exploring ideas, understanding how things work and turning imagination into something real.</p><p>MEMORIEXEE is a reflection of that journey — not a finished destination, but a personal digital world that grows as I do. It brings together the things I think about, the things I want to build and the moments that shape my perspective.</p><p>Some chapters are planned. Some are still unwritten. I believe there is meaning in both.</p></div></div>
+<div class="pillars">
+<article class="pillar"><small>01 / CURIOSITY</small><div><h3>Always learning.</h3><p>Asking questions, exploring unfamiliar paths and staying open to new ways of thinking.</p></div></article>
+<article class="pillar"><small>02 / CREATION</small><div><h3>Make it matter.</h3><p>Building digital spaces and ideas with intention, personality and a point of view.</p></div></article>
+<article class="pillar"><small>03 / AMBITION</small><div><h3>Keep becoming.</h3><p>Taking small steps toward bigger goals, without losing sight of the process.</p></div></article>
+</div></div></section>
+<section class="section" style="border:0;padding-top:0"><div class="wrap statement"><div class="eyebrow">A PERSONAL REMINDER</div><h2>Build quietly.<br>Think deeply.<br>Let the work speak.</h2><p>Not everything needs to be understood by everyone. Some things are worth building simply because they mean something to you.</p></div></section>
+<section class="section"><div class="wrap"><div class="eyebrow">02 / WHAT SHAPES MY WORLD</div><h2>Three things I<br><em>keep close.</em></h2><div class="timeline">
+<article class="time-item"><span>01 — THOUGHTS</span><h3>Ideas & perspectives</h3><p>The questions, observations and reflections that keep my mind active and my point of view evolving.</p></article>
+<article class="time-item"><span>02 — MEMORIES</span><h3>Moments & meaning</h3><p>Experiences and fragments of life that become part of a person's story, even when no one else sees them.</p></article>
+<article class="time-item"><span>03 — AMBITIONS</span><h3>Plans & possibilities</h3><p>The goals still taking shape, the skills still being learned and the future I am working toward.</p></article>
+</div></div></section>
+<section class="signature wrap"><p>THE STORY IS STILL IN PROGRESS</p><h2>WELCOME TO<br><span>MY OPEKKHA WORLD.</span></h2><p>— NAYEEM EVAN</p></section>
+<footer class="site-footer">
+<div class="footer-shell">
+<div class="footer-contact"><div class="footer-contact-kicker">A WORLD OF<br>MY OWN. ↗</div><a class="footer-contact-title" href="https://www.instagram.com/memoriexee/">Let's connect</a><a class="footer-contact-button" href="https://www.instagram.com/memoriexee/" aria-label="Contact on Instagram">→</a></div>
+<div class="footer-info">
+<div class="footer-brandline">A personal world for <span>curious minds.</span></div>
+<div class="footer-col"><span class="footer-label">EXPLORE</span><a href="./">Home</a><a href="index.html#worlds">My World</a><a href="about.html">About Me</a></div>
+<div class="footer-col"><span class="footer-label">MY SPACES</span><a href="portfolio/">Portfolio</a><a href="business/">Business</a><a href="finance/">Finance</a></div>
+<div class="footer-col"><span class="footer-label">FOLLOW THE JOURNEY</span><span>Find me across the internet.</span><div class="footer-socials"><a href="https://www.instagram.com/memoriexee/" target="_blank" rel="noopener">ig</a><a href="#top">↑</a></div></div>
+</div>
+<div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
+</div>
+</footer>
+</main>
+</body></html>
