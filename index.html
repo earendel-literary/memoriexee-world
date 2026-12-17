@@ -38,21 +38,23 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 
 /* Extended editorial homepage */
 .section-wrap{width:min(1450px,calc(100% - 9.2vw));margin:0 auto}
-.ticker{position:relative;display:flex;align-items:center;gap:0;overflow:hidden;min-height:82px;padding:0 clamp(20px,4.6vw,90px);border-top:1px solid #ffffff18;border-bottom:1px solid #ffffff18;background:linear-gradient(180deg,#101010 0%,#090909 100%);isolation:isolate}
-.ticker:before,.ticker:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:clamp(35px,7vw,110px);pointer-events:none}
-.ticker:before{left:0;background:linear-gradient(90deg,#090909 0%,rgba(9,9,9,.82) 30%,transparent 100%)}
-.ticker:after{right:0;background:linear-gradient(270deg,#090909 0%,rgba(9,9,9,.82) 30%,transparent 100%)}
-.ticker-label{position:relative;z-index:3;flex:0 0 auto;padding-right:28px;margin-right:28px;border-right:1px solid #ffffff26;color:#777;font:9px var(--mono);letter-spacing:.16em;white-space:nowrap}
-.ticker-label:before{content:"";display:inline-block;width:6px;height:6px;margin:0 10px 1px 0;border-radius:50%;background:var(--yellow);box-shadow:0 0 12px #f4ef3280}
-.ticker-window{min-width:0;overflow:hidden;flex:1}
-.ticker-track{display:flex;align-items:center;gap:0;width:max-content;animation:ticker 38s linear infinite;will-change:transform}
-.ticker-group{display:flex;align-items:center;flex:0 0 auto}
-.ticker-group span{display:inline-flex;align-items:center;gap:28px;padding:0 28px;color:#e5e4df;font:600 12px var(--sans);letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}
-.ticker-group b{display:inline-block;width:6px;height:6px;border:1px solid var(--yellow);transform:rotate(45deg);font-size:0;font-weight:400}
-.ticker:hover .ticker-track{animation-play-state:paused}
-@keyframes ticker{to{transform:translateX(-50%)}}
-@media(max-width:760px){.ticker{min-height:68px;padding:0 18px}.ticker-label{font-size:8px;padding-right:14px;margin-right:14px}.ticker-group span{font-size:10px;gap:18px;padding:0 18px}}
-@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+.ribbon-section{position:relative;overflow:hidden;padding:30px 0 34px;background:#050505;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12;isolation:isolate}
+.ribbon{position:relative;left:-2%;width:104%;overflow:hidden;white-space:nowrap;transform:rotate(-1.35deg);display:flex;align-items:center}
+.ribbon-yellow{height:76px;background:#f4ef32;color:#080808;z-index:2;box-shadow:0 8px 24px #0008}
+.ribbon-dark{height:72px;margin-top:8px;background:#0b0b0b;color:#f4f2eb;border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;transform:rotate(.7deg);z-index:1}
+.ribbon-track{display:flex;width:max-content;flex:0 0 auto;align-items:center;will-change:transform}
+.ribbon-track-left{animation:ribbon-left 34s linear infinite}
+.ribbon-track-right{animation:ribbon-right 38s linear infinite}
+.ribbon-group{display:flex;align-items:center;flex:0 0 auto}
+.ribbon-group span{display:inline-block;padding:0 22px;font:800 clamp(23px,3.15vw,43px)/1 var(--sans);letter-spacing:-.055em;text-transform:uppercase;white-space:nowrap}
+.ribbon-group b{display:inline-block;padding:0 8px;font-size:clamp(18px,2.2vw,28px);line-height:1;color:inherit}
+.ribbon-dark .ribbon-group span:nth-of-type(odd){color:transparent;-webkit-text-stroke:1px #777}
+.ribbon-dark .ribbon-group span:nth-of-type(even){color:#f4f2eb}
+.ribbon:hover .ribbon-track{animation-play-state:paused}
+@keyframes ribbon-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ribbon-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:760px){.ribbon-section{padding:22px 0 25px}.ribbon-yellow{height:58px}.ribbon-dark{height:56px;margin-top:5px}.ribbon-group span{font-size:clamp(19px,5vw,27px);padding:0 15px}.ribbon-group b{font-size:17px;padding:0 4px}}
+@media(prefers-reduced-motion:reduce){.ribbon-track{animation:none}}
 .story-section{padding:clamp(85px,12vw,165px) 0}
 .eyebrow{font:10px var(--mono);letter-spacing:.17em;color:var(--yellow);text-transform:uppercase;margin-bottom:24px}
 .manifesto{display:grid;grid-template-columns:.7fr 2fr;gap:7vw;align-items:start}
@@ -176,11 +178,18 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <div class="hero-foot"><div><span class="live-dot"></span>Independent digital world</div><div class="center"><strong>Nayeem Evan</strong> · Creator of MEMORIEXEE</div><div class="right">A WORLD OF MY OWN — 001</div></div>
 <div class="scroll">SCROLL <b>↓</b></div>
 </section>
-<section class="ticker" aria-label="Ideas ticker"><div class="ticker-label">A FEW THINGS THAT DEFINE ME</div><div class="ticker-window"><div class="ticker-track"><div class="ticker-group">
-<span>MEMORIES <b></b></span><span>CREATIVITY <b></b></span><span>BUSINESS <b></b></span><span>FINANCE <b></b></span><span>PERSONAL VISION <b></b></span><span>DIGITAL WORLDS <b></b></span><span>IDEAS <b></b></span>
-</div><div class="ticker-group" aria-hidden="true">
-<span>MEMORIES <b></b></span><span>CREATIVITY <b></b></span><span>BUSINESS <b></b></span><span>FINANCE <b></b></span><span>PERSONAL VISION <b></b></span><span>DIGITAL WORLDS <b></b></span><span>IDEAS <b></b></span>
-</div></div></div></section>
+<section class="ribbon-section" aria-label="Things that define me">
+<div class="ribbon ribbon-yellow" aria-label="A few things that define me">
+<div class="ribbon-track ribbon-track-left">
+<div class="ribbon-group"><span> A FEW THINGS THAT DEFINE ME </span><b>✦</b><span> MEMORIES </span><b>✦</b><span> CREATIVITY </span><b>✦</b><span> PERSONAL VISION </span><b>✦</b><span> DIGITAL WORLDS </span><b>✦</b><span> IDEAS </span><b>✦</b></div>
+<div class="ribbon-group" aria-hidden="true"><span> A FEW THINGS THAT DEFINE ME </span><b>✦</b><span> MEMORIES </span><b>✦</b><span> CREATIVITY </span><b>✦</b><span> PERSONAL VISION </span><b>✦</b><span> DIGITAL WORLDS </span><b>✦</b><span> IDEAS </span><b>✦</b></div>
+</div></div>
+<div class="ribbon ribbon-dark" aria-label="Interests and ambitions">
+<div class="ribbon-track ribbon-track-right">
+<div class="ribbon-group"><span> THOUGHTS </span><b>✦</b><span> MEMORIES </span><b>✦</b><span> BUSINESS </span><b>✦</b><span> FINANCE </span><b>✦</b><span> AMBITION </span><b>✦</b><span> MY WORLD </span><b>✦</b></div>
+<div class="ribbon-group" aria-hidden="true"><span> THOUGHTS </span><b>✦</b><span> MEMORIES </span><b>✦</b><span> BUSINESS </span><b>✦</b><span> FINANCE </span><b>✦</b><span> AMBITION </span><b>✦</b><span> MY WORLD </span><b>✦</b></div>
+</div></div>
+</section>
 <section class="story-section section-wrap reveal">
 <div class="manifesto"><div><div class="eyebrow">01 / THE IDEA</div><div class="card-index">A PERSONAL UNIVERSE</div></div><div><h2>Not just a website.<br>A space for <em>everything</em><br>I'm becoming.</h2><p>MEMORIEXEE is where my thoughts, interests and ambitions come together. A growing digital world built around curiosity, expression and the freedom to create something of my own.</p></div></div>
 <div class="stats"><div class="stat"><span>One mind. One point of view.</span></div><div class="stat"><span>Worlds to explore and build.</span></div><div class="stat"><span>Ideas still becoming reality.</span></div></div>
