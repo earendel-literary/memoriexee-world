@@ -129,6 +129,18 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 @media(max-width:900px){.footer-contact{grid-template-columns:150px 1fr 70px;gap:22px;min-height:210px}.footer-contact-button{width:64px;height:64px}.footer-info{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
 @media(max-width:560px){.site-footer{margin:48px 0 18px!important;padding:0 14px!important}.footer-contact{min-height:190px;grid-template-columns:1fr 58px;gap:12px;padding:32px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(42px,11vw,58px)}.footer-contact-button{width:54px;height:54px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:30px 18px;padding:32px 22px}.footer-brandline{font-size:25px}.footer-col{font-size:11px}.footer-col .footer-label{font-size:10px}.footer-socials{gap:17px}.footer-socials a{font-size:16px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}}
 </style>
+<style>
+@media(max-width:760px){
+.site-footer{margin:48px 0 18px!important;padding:0 14px!important}
+.footer-contact{grid-template-columns:minmax(0,1fr) 58px!important;gap:14px!important;min-height:180px!important;padding:30px 22px!important}
+.footer-contact-kicker{grid-column:1/-1}
+.footer-contact-title{font-size:clamp(38px,10vw,56px)!important}
+.footer-contact-button{width:54px!important;height:54px!important}
+.footer-info{grid-template-columns:1fr 1fr!important;gap:28px 18px!important;padding:30px 22px!important}
+.footer-brandline{font-size:25px!important}
+.footer-bottom{flex-direction:column!important;align-items:flex-start!important;padding:14px 22px!important;line-height:1.6}
+}
+</style>
 </head>
 <body>
 <header>
@@ -173,20 +185,20 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <div class="note-grid"><article class="note"><small>NOTE — 001</small><h3>Stay curious.</h3><p>Keep asking questions. Keep learning. Never let familiarity become a limit.</p></article><article class="note"><small>NOTE — 002</small><h3>Make it personal.</h3><p>Create with intention. Let the work carry a point of view, not just a style.</p></article><article class="note"><small>NOTE — 003</small><h3>Play the long game.</h3><p>Progress takes patience. Build something meaningful, one step at a time.</p></article></div>
 </section>
 <section class="final-cta section-wrap reveal"><div class="eyebrow">THE NEXT CHAPTER STARTS HERE</div><h2>Welcome to my<br><span>OPEKKHA WORLD.</span></h2><p>There's more to discover, more to create, and a lot still waiting to take shape.</p><a class="btn btn-primary" href="portfolio/">Step inside <span>↗</span></a></section>
-<footer class="site-footer">
-<div class="footer-shell">
-  <div class="footer-contact">
-    <div class="footer-contact-kicker">A WORLD OF<br>MY OWN. ↗</div>
-    <a class="footer-contact-title" href="https://www.instagram.com/evanexego/">Let's connect</a>
-    <a class="footer-contact-button" href="https://www.instagram.com/evanexego/" aria-label="Contact on Instagram">→</a>
+<footer class="site-footer" style="display:block;width:100%;max-width:none;margin:70px 0 28px;padding:0 clamp(14px,4.6vw,70px);background:transparent;border:0;box-sizing:border-box;font-family:Arial,sans-serif;letter-spacing:normal;">
+<div class="footer-shell" style="display:block;box-sizing:border-box;width:100%;max-width:1450px;margin:0 auto;background:#0b0b0b;border:2px solid #f4ef32;border-radius:22px;overflow:hidden;box-shadow:0 18px 55px rgba(0,0,0,.45);">
+  <div class="footer-contact" style="box-sizing:border-box;min-height:220px;display:grid;grid-template-columns:200px minmax(0,1fr) 82px;align-items:center;gap:30px;padding:42px 48px;background:#f4ef32;color:#101010;">
+    <div class="footer-contact-kicker" style="font-size:12px;line-height:1.5;font-weight:700;text-transform:uppercase;">A WORLD OF<br>MY OWN. ↗</div>
+    <a class="footer-contact-title" href="https://www.instagram.com/evanexego/" style="display:inline-block;width:max-content;max-width:100%;font-size:clamp(42px,6vw,76px);line-height:1;font-weight:800;letter-spacing:-.07em;color:#101010;text-decoration:none;border-bottom:2px solid #101010;padding-bottom:9px;">Let's connect</a>
+    <a class="footer-contact-button" href="https://www.instagram.com/evanexego/" aria-label="Contact on Instagram" style="width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#101010;color:#f4ef32;font-size:32px;text-decoration:none;">→</a>
   </div>
-  <div class="footer-info">
-    <div class="footer-brandline">A personal world for <span>curious minds.</span></div>
-    <div class="footer-col"><span class="footer-label">EXPLORE</span><a href="./">Home</a><a href="#worlds">My World</a><a href="#about">About Me</a></div>
-    <div class="footer-col"><span class="footer-label">MY SPACES</span><a href="portfolio/">Portfolio</a><a href="business/">Business</a><a href="finance/">Finance</a></div>
-    <div class="footer-col"><span class="footer-label">FOLLOW THE JOURNEY</span><span>Find me across the internet.</span><div class="footer-socials"><a href="https://www.instagram.com/evanexego/" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="#top" aria-label="Back to top">↑</a></div></div>
+  <div class="footer-info" style="box-sizing:border-box;display:grid;grid-template-columns:1.1fr 1fr 1fr 1.2fr;gap:30px;padding:42px 48px;background:#0b0b0b;color:#eee;">
+    <div class="footer-brandline" style="max-width:220px;font-size:30px;line-height:1.08;font-weight:800;letter-spacing:-.06em;color:#eee;">A personal world for <span style="color:#f4ef32;">curious minds.</span></div>
+    <div class="footer-col" style="display:flex;flex-direction:column;align-items:flex-start;gap:11px;font-size:12px;line-height:1.5;color:#d0d0cc;"><span class="footer-label" style="font-size:11px;font-weight:800;color:#f4ef32;margin-bottom:9px;">EXPLORE</span><a href="./" style="color:#d0d0cc;text-decoration:none;">Home</a><a href="#worlds" style="color:#d0d0cc;text-decoration:none;">My World</a><a href="#about" style="color:#d0d0cc;text-decoration:none;">About Me</a></div>
+    <div class="footer-col" style="display:flex;flex-direction:column;align-items:flex-start;gap:11px;font-size:12px;line-height:1.5;color:#d0d0cc;"><span class="footer-label" style="font-size:11px;font-weight:800;color:#f4ef32;margin-bottom:9px;">MY SPACES</span><a href="portfolio/" style="color:#d0d0cc;text-decoration:none;">Portfolio</a><a href="business/" style="color:#d0d0cc;text-decoration:none;">Business</a><a href="finance/" style="color:#d0d0cc;text-decoration:none;">Finance</a></div>
+    <div class="footer-col" style="display:flex;flex-direction:column;align-items:flex-start;gap:11px;font-size:12px;line-height:1.5;color:#d0d0cc;"><span class="footer-label" style="font-size:11px;font-weight:800;color:#f4ef32;margin-bottom:9px;">FOLLOW THE JOURNEY</span><span>Find me across the internet.</span><div class="footer-socials" style="display:flex;gap:22px;margin-top:8px;"><a href="https://www.instagram.com/evanexego/" target="_blank" rel="noopener" aria-label="Instagram" style="color:#f4ef32;font-size:18px;text-decoration:none;font-weight:800;">ig</a><a href="#top" aria-label="Back to top" style="color:#f4ef32;font-size:18px;text-decoration:none;font-weight:800;">↑</a></div></div>
   </div>
-  <div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
+  <div class="footer-bottom" style="box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:16px 48px;border-top:1px solid #ffffff25;background:#0b0b0b;color:#888;font-size:9px;letter-spacing:.08em;"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top" style="color:#f4ef32;text-decoration:none;">BACK TO TOP ↑</a></div>
 </div>
 </footer>
 <script>
