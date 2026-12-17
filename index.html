@@ -128,6 +128,11 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .footer-bottom a{color:#f4ef32}
 @media(max-width:900px){.footer-contact{grid-template-columns:150px 1fr 70px;gap:22px;min-height:210px}.footer-contact-button{width:64px;height:64px}.footer-info{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
 @media(max-width:560px){.site-footer{margin:48px 0 18px!important;padding:0 14px!important}.footer-contact{min-height:190px;grid-template-columns:1fr 58px;gap:12px;padding:32px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(42px,11vw,58px)}.footer-contact-button{width:54px;height:54px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:30px 18px;padding:32px 22px}.footer-brandline{font-size:25px}.footer-col{font-size:11px}.footer-col .footer-label{font-size:10px}.footer-socials{gap:17px}.footer-socials a{font-size:16px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}}
+
+.welcome-glow{display:inline-block;color:#f4ef32;text-shadow:0 0 7px rgba(244,239,50,.55),0 0 18px rgba(244,239,50,.32);animation:welcome-glow 2.8s ease-in-out infinite;will-change:opacity,text-shadow}
+@keyframes welcome-glow{0%,100%{opacity:.78;text-shadow:0 0 5px rgba(244,239,50,.35),0 0 12px rgba(244,239,50,.18)}50%{opacity:1;text-shadow:0 0 9px rgba(244,239,50,.85),0 0 24px rgba(244,239,50,.62),0 0 38px rgba(244,239,50,.24)}}
+@media(prefers-reduced-motion:reduce){.welcome-glow{animation:none;opacity:1}}
+
 </style>
 <style>
 @media(max-width:760px){
@@ -152,7 +157,7 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <section class="hero page">
 <div class="portrait" role="img" aria-label="Nayeem Evan portrait"></div>
 <div class="hero-inner">
-<div class="kicker"><i></i> WELCOME TO MY OPEKKHA WORLD</div>
+<div class="kicker"><i></i> <span class="welcome-glow">WELCOME TO MY OPEKKHA WORLD</span></div>
 <h1><span class="line">I'M NAYEEM</span><span class="line"><span class="accent">EVAN.</span> THIS IS</span><span class="line">MY WORLD.</span></h1>
 <p class="hero-copy">A mind shaped by <strong>memories, ideas and ambition.</strong><br>A personal universe where I explore, create, and build a story that is entirely my own.</p>
 <div class="actions"><a class="btn btn-primary" href="portfolio/">Explore my world <span>↗</span></a><a class="btn btn-secondary" href="about.html">Discover more <span>↓</span></a></div>
