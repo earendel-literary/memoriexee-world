@@ -135,6 +135,13 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 @keyframes welcome-box-pulse{0%,100%{box-shadow:0 0 8px rgba(244,239,50,.22),0 0 18px rgba(244,239,50,.14),inset 0 0 12px rgba(244,239,50,.06)}50%{box-shadow:0 0 18px rgba(244,239,50,.5),0 0 38px rgba(244,239,50,.34),inset 0 0 20px rgba(244,239,50,.14)}}
 @media(prefers-reduced-motion:reduce){.hero .hero-inner .kicker,.hero .hero-inner .kicker .welcome-glow{animation:none!important;opacity:1!important}}
 
+
+/* FINAL WELCOME ANIMATION OVERRIDE */
+.hero .hero-inner .kicker{border:1px solid #fff84a!important;box-shadow:0 0 16px rgba(255,248,74,.55),0 0 34px rgba(255,248,74,.35),inset 0 0 18px rgba(255,248,74,.14)!important;animation:welcome-frame-flash 1.15s ease-in-out infinite!important}
+.hero .hero-inner .kicker .welcome-glow{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;text-shadow:0 0 4px #fff,0 0 9px #fff84a,0 0 18px #fff000,0 0 32px #ffe600,0 0 54px #ffdf00!important;animation:welcome-letter-flash .9s ease-in-out infinite!important;opacity:1!important}
+@keyframes welcome-letter-flash{0%,100%{filter:brightness(1);text-shadow:0 0 3px #fff,0 0 8px #fff84a,0 0 18px #fff000,0 0 32px #ffe600,0 0 48px #ffdf00}50%{filter:brightness(2);text-shadow:0 0 8px #fff,0 0 16px #fff,0 0 30px #fff000,0 0 52px #ffe600,0 0 76px #ffdf00}}
+@keyframes welcome-frame-flash{0%,100%{box-shadow:0 0 10px rgba(255,248,74,.35),0 0 22px rgba(255,248,74,.20),inset 0 0 10px rgba(255,248,74,.08)}50%{box-shadow:0 0 24px rgba(255,248,74,.8),0 0 48px rgba(255,248,74,.55),inset 0 0 24px rgba(255,248,74,.2)}}
+
 </style>
 <style>
 @media(max-width:760px){
