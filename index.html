@@ -138,6 +138,11 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .footer-wordmark{margin-top:12px}
 .footer-bottom{padding-top:22px}
 @media(max-width:760px){.site-footer{padding:0 14px 18px!important;margin-top:48px!important}.footer-shell{padding:45px 18px 22px;border-radius:17px}.footer-main{padding-bottom:38px}}
+
+/* Explicit footer box layout */
+.site-footer{width:100%!important;max-width:none!important;margin:58px 0 0!important;padding:0 4vw 28px!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.footer-shell{box-sizing:border-box!important}
+@media(max-width:760px){.site-footer{padding:0 14px 18px!important;margin-top:42px!important}.footer-shell{padding:54px 18px 22px!important;border-radius:18px!important}}
 </style>
 </head>
 <body>
@@ -183,7 +188,7 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <div class="note-grid"><article class="note"><small>NOTE — 001</small><h3>Stay curious.</h3><p>Keep asking questions. Keep learning. Never let familiarity become a limit.</p></article><article class="note"><small>NOTE — 002</small><h3>Make it personal.</h3><p>Create with intention. Let the work carry a point of view, not just a style.</p></article><article class="note"><small>NOTE — 003</small><h3>Play the long game.</h3><p>Progress takes patience. Build something meaningful, one step at a time.</p></article></div>
 </section>
 <section class="final-cta section-wrap reveal"><div class="eyebrow">THE NEXT CHAPTER STARTS HERE</div><h2>Welcome to my<br><span>OPEKKHA WORLD.</span></h2><p>There's more to discover, more to create, and a lot still waiting to take shape.</p><a class="btn btn-primary" href="portfolio/">Step inside <span>↗</span></a></section>
-<footer class="site-footer section-wrap"><div class="footer-shell">
+<footer class="site-footer section-wrap"><div class="footer-shell" style="display:block;width:100%;max-width:1450px;margin:0 auto;padding:64px 42px 28px;border:2px solid #f4ef32;border-radius:24px;background:#0d0d0a;box-shadow:0 0 0 2px rgba(244,239,50,.12),0 0 35px rgba(244,239,50,.28),0 0 80px rgba(244,239,50,.14);">
 <div class="footer-main">
   <div class="footer-brand">
     <a class="footer-logo" href="./">MEMORIE<span>XEE</span><sup>®</sup></a>
