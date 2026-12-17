@@ -124,6 +124,11 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .footer-bottom{max-width:1450px;margin:0 auto;padding-top:22px;border-top:1px solid #ffffff19;display:flex;justify-content:space-between;align-items:center;gap:18px;color:#777;font:9px var(--mono);letter-spacing:.09em}
 .footer-bottom a{color:#d0cfca}
 @media(max-width:760px){.site-footer{padding:55px 20px 22px!important}.footer-main{grid-template-columns:1fr;gap:42px;padding-bottom:48px}.footer-links{gap:14px}.footer-label{font-size:8px}.footer-col a{font-size:11px}.footer-wordmark{font-size:14vw;margin-bottom:23px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px;font-size:8px}}
+
+/* Enclosed footer panel */
+.site-footer{position:relative!important;width:calc(100% - 9.2vw)!important;max-width:1450px!important;margin:70px auto 28px!important;padding:78px clamp(22px,4vw,60px) 26px!important;border:1px solid rgba(244,239,50,.48)!important;border-radius:22px!important;box-shadow:0 0 0 1px rgba(244,239,50,.08),0 0 28px rgba(244,239,50,.12),0 0 65px rgba(244,239,50,.07)!important;background:linear-gradient(145deg,#11110d 0%,#090909 55%,#101009 100%)!important}
+.site-footer:before{content:"FOOTER";position:absolute;top:0;left:clamp(22px,4vw,60px);transform:translateY(-50%);padding:8px 17px;border:1px solid rgba(244,239,50,.75);border-radius:7px;background:#0b0b09;color:#f4ef32;font:9px var(--mono);letter-spacing:.2em;box-shadow:0 0 18px rgba(244,239,50,.18)}
+@media(max-width:760px){.site-footer{width:calc(100% - 28px)!important;margin:55px auto 18px!important;padding:62px 20px 22px!important;border-radius:17px!important}.site-footer:before{left:20px}}
 </style>
 </head>
 <body>
