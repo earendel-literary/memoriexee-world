@@ -58,6 +58,21 @@ h2{font-size:clamp(40px,6vw,82px);line-height:.96;letter-spacing:-.075em;margin:
 @media(max-width:760px){.wrap{width:calc(100% - 38px)}.hero{min-height:78vh;padding:150px 0 65px}.hero-meta{gap:16px;flex-wrap:wrap}.intro-grid{grid-template-columns:1fr;gap:30px}.market-grid{grid-template-columns:1fr}.market-card.featured{grid-row:auto;min-height:360px}.market-card{min-height:260px}.principles{grid-template-columns:1fr}.principle{min-height:180px}.statement{width:calc(100% - 24px)}.statement p{margin-left:0}.footer-contact{grid-template-columns:1fr 56px;gap:12px;padding:30px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(36px,10vw,55px)}.footer-contact-button{width:52px;height:52px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:28px 18px;padding:30px 22px}.footer-brandline{font-size:24px}.footer-col{font-size:11px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}nav a:nth-child(3),nav a:nth-child(4){display:none}}
 @media(max-width:480px){header{border-radius:14px}.brand{font-size:10px}.brand-logo{width:29px;height:29px}nav{gap:10px}nav a{font-size:9px}.header-cta{font-size:9px;padding:9px 10px}.hero{padding-top:140px}.hero h1{font-size:clamp(60px,14vw,78px)}.lead{font-size:13px}.footer-contact{min-height:180px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Premium market destination cards */
+.market-card{cursor:pointer;border-radius:18px;isolation:isolate;box-shadow:0 18px 55px #0005;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+.market-card:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 15%,#ffffff0b 48%,transparent 75%);transform:translateX(-120%);transition:transform .8s ease}
+.market-card:hover:before,.market-card:focus-visible:before{transform:translateX(120%)}
+.market-card:hover,.market-card:focus-visible{transform:translateY(-7px);border-color:#f4ef32a8;box-shadow:0 24px 75px #000a,0 0 28px #f4ef3210;outline:none}
+.market-card .card-index{display:flex;align-items:center;gap:10px;color:#d5d4c9}
+.market-card .card-index:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--yellow);box-shadow:0 0 14px #f4ef32}
+.market-card .card-link{position:relative;z-index:2;width:max-content;min-width:min(100%,280px);gap:26px;border:1px solid #ffffff35;border-radius:999px;padding:14px 17px;margin-top:28px;background:#ffffff08;color:#f4ef32;letter-spacing:.1em;transition:.3s}
+.market-card .card-link span:last-child{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--yellow);color:#111;font-size:16px;transition:transform .3s}
+.market-card:hover .card-link,.market-card:focus-visible .card-link{background:var(--yellow);color:#111;border-color:var(--yellow)}
+.market-card:hover .card-link span:last-child,.market-card:focus-visible .card-link span:last-child{background:#111;color:var(--yellow);transform:rotate(45deg)}
+.market-card .card-symbol{transition:transform .5s,color .5s}
+.market-card:hover .card-symbol{transform:scale(1.08) translate(-8px,-5px);color:#ffffff13}
+@media(max-width:760px){.market-card{border-radius:16px}.market-card .card-link{width:100%;justify-content:space-between}}
 </style>
 </head>
 <body id="top">
@@ -93,4 +108,14 @@ h2{font-size:clamp(40px,6vw,82px);line-height:.96;letter-spacing:-.075em;margin:
 <div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
 </div></footer>
 </main>
+
+<script>
+document.querySelectorAll('.market-card').forEach(card=>{
+ const link=card.querySelector('.card-link'); if(!link)return;
+ const target=link.getAttribute('href');
+ card.setAttribute('tabindex','0');card.setAttribute('role','link');
+ card.addEventListener('click',e=>{if(e.target.closest('a'))return;window.location.href=target;});
+ card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();window.location.href=target;}});
+});
+</script>
 </body></html>
